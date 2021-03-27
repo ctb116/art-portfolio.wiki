@@ -41,7 +41,7 @@ REACT_APP_FIREBASE_STORAGE_BUCKET = "YOUR-PROJECT-NAME.appspot.com"
 REACT_APP_FIREBASE_MESSAGING_SENDER_ID = "YOUR-PROJECT-SENDER-ID"
 REACT_APP_FIREBASE_APP_ID = "YOUR-PROJECT-APP-ID"
 REACT_APP_FIREBASE_DATABASE_URL = "https://YOUR-PROJECT-NAME.firebaseio.com"
-``
+```
 
 *Note:* Do not need firebaseConfig.measurementId`. For `REACT_APP_FIREBASE_DATABASE_URL`, use the url as is but add your Firebase project name instead of YOUR-PROJECT-NAME. Use hyphens for spaces as in the example.
 
